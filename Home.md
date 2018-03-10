@@ -1,3 +1,3 @@
-Welcome to the Event Planner website wiki!
+Welcome to the KS-Pact website wiki!
 
-This is a website to help plan large events, such as conferences or outreach events. Mainly this website is a way to keep a collection of documents together and share them with others.
+This website is a tool to help share resources and information about computational thinking. This idea was started by a couple educators at Kansas State University to help out all the K-12 educators in Kansas.
