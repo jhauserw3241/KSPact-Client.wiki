@@ -1,17 +1,15 @@
-## Home Page
-This page will give you a baisc introduction to the website.
+This website will contain several aspects of functionality.
 
-## Events Page
-This page serves as a dashboard for the events that an individual user has active at one point in time.
+There will be a home page that will contain basic information about the purpose of KS-Pact and how to get involved.
 
-## Event Page
-This page contains all the information about a specific event. Each event will have a series of components, including:
-* Event Information, which includes the following attributes:
-  * Name
-  * Start date
-  * End date
-  * Event date(s)
-* Agenda
-* Budget
+There will be a member page that tracks the information about the KS-Pact members. This page can be used by members to find information about other members. Additionally, this page will allow owners to promote people to admin positions. Additionally, this page will let admins ban members.
 
-These components serve as links to different parts of a project. Every component, except for the event information component will contain, both a URL and path. These link to a online document or a local document that contains the information about a specific part of the project.
+A hardware page will be available so that people can see the hardware that is available for members to checkout. This page will allow admins to add new pieces of hardware or remove pieces of hardware. Additionally, a related page will allow admins to approve hardware requests.
+
+The curriculum page will contain information about the different curriculums and lesson plans. This page will also allow admins to add or remove curriculums from this page.
+
+The software page will contain information about different software tools. This page will also allow admins to add or remove software tools.
+
+There will also be a dashboard page that will contain information about that specific user. This page will link to the user's profile and allow them to change information on their profile. This page will also allow people to be able to see information about their hardware requests. They can track or cancel their requests from this portal.
+
+A future work would be to add achievements for teachers using a certain number of curriculums or pieces of software. Another future work piece would be to add tags to help people find hardware, curriculums, or software tools that help them the most.
